@@ -131,4 +131,4 @@ streamlit run app.py
 
 **Pranjali Dhoke**
 
-Aspiring Data Scientist | AI & Machine Learning Enthusiast
+ Machine Learning Engineer | AI & Data Scientist
